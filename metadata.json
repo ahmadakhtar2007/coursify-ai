@@ -1,0 +1,8 @@
+{
+  "name": "Coursify AI",
+  "description": "An AI-powered course generator that creates structured learning paths, modules, interactive quizzes, and practical projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
